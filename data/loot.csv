@@ -1,0 +1,95 @@
+﻿0,Damaged Handgun,Common,Weapon,16,2,0,0
+1,Rusty Short Sword,Common,Weapon,6,2,0,0
+2,Battle Fork,Common,Weapon,22,2,0,0
+3,Handy Cutlass,Common,Weapon,16,3,0,0
+4,Old Knife,Common,Weapon,7,1,0,0
+5,Wooden Pipe,Common,Charm,1,0,0,2
+6,Teddy Bear,Common,Charm,94,0,0,1
+7,Rusty Pitchfork,Common,Weapon,6,2,0,0
+8,Wooden Bat,Common,Weapon,23,3,0,0
+9,Glass Shard Mace,Common,Weapon,96,2,0,0
+10,Tyre Iron,Common,Weapon,32,1,0,0
+11,Throwing Stars,Common,Weapon,66,3,0,0
+12,Old Shovel,Common,Weapon,22,1,0,0
+13,Ancient Toaster,Common,Charm,25,0,0,1
+14,Kettle,Common,Charm,25,0,0,1
+15,Screwdriver,Common,Weapon,74,1,0,0
+16,Old Shoe,Common,Charm,11,0,0,2
+17,Shield,Common,Armor,18,0,2,0
+18,Gamekid,Common,Charm,102,0,0,3
+19,Basic Brew Bottle,Common,Charm,14,0,0,1
+20,Helmet,Common,Armor,58,0,3,0
+21,Canned Mudrat Meat,Common,Charm,76,0,1,0
+22,Bow and Arrow,Common,Weapon,82,2,0,0
+23,Old Clock,Common,Charm,88,0,0,2
+24,Bent Bottle Cap,Common,Charm,70,1,0,3
+26,Golden Bottle Opener,Rare,Charm,213,0,0,3
+27,Rifle,Rare,Weapon,210,4,0,0
+28,Re-enforced Bottle Hammer,Rare,Weapon,106,3,0,1
+29,Body Armor,Rare,Armor,198,0,5,0
+30,Oxygen Tank,Rare,Armor,210,0,2,1
+31,Power Glove,Rare,Armor,267,1,4,0
+32,Specs,Rare,Charm,216,0,0,4
+33,Hard Hat,Rare,Armor,92,0,3,1
+34,Radiating Hyena Jerky,Rare,Charm,261,0,3,3
+35,Flame Rifle,Rare,Weapon,416,6,0,0
+36,Gas Mask,Rare,Armor,207,0,2,2
+37,Blood Pack,Rare,Charm,231,0,4,2
+38,Dildo,Rare,Charm,368,2,0,4
+39,Silver Ring,Rare,Charm,436,1,0,5
+40,Silver Bottle Cap,Rare,Charm,240,0,1,6
+41,Glowing Bottle Cap,Unique,Charm,540,6,0,2
+42,Diamond Ring,Unique,Charm,560,0,0,7
+43,Anchovies,Unique,Charm,460,3,1,5
+44,Cigarettes,Unique,Charm,460,9,0,2
+45,Bottle Bot,Unique,Charm,488,7,2,0
+46,Minigun,Unique,Weapon,436,0,3,8
+47,Nuke Ammo Box,Unique,Charm,485,2,0,8
+48,Laser Pistol,Unique,Weapon,560,0,5,5
+49,Seed Phrase,Unique,Charm,550,0,1,9
+50,Bottle Launcher,Unique,Weapon,520,2,0,9
+51,Wooden Spoon,Scrap,Charm,0,0,0,0
+52,Battle Dildo,Rare,Weapon,360,5,0,4
+53,Beast Mode Inhaler,Custom,Charm,1674,8,3,3
+54,Med Kit,Custom,Charm,1674,0,10,4
+55,Glowing Four Leaf Clover,Custom,Charm,1674,0,0,14
+56,Armored Jock Strap,Custom,Armor,1674,0,12,2
+57,Ninja Snake Dagger,Custom,Weapon,1674,9,2,3
+58,Turtle Shell Shield,Custom,Armor,1674,0,14,0
+59,Dual Lightsabers,Custom,Weapon,1674,12,0,2
+60,Battle Bong,Custom,Weapon,1674,9,0,5
+61,Toxic Rappers Microphone,Custom,Charm,1674,0,5,9
+62,Dalis Moustache,Custom,Charm,1674,0,2,12
+63,Battle Brush,Custom,Weapon,1674,8,0,6
+64,Paintshredder,Custom,Weapon,1674,10,4,0
+65,Badass Scythe,Custom,Weapon,1674,10,2,2
+66,Battle Brolly,Custom,Weapon,1674,7,6,1
+67,Sonic Blaster,Custom,Weapon,1674,9,1,4
+68,Naughty Nunchaku,Custom,Weapon,1674,6,3,5
+69,Cap Gun,Custom,Weapon,1674,7,0,7
+70,Cannon Cups,Custom,Armor,1674,5,5,4
+71,Chikin' Bow,Custom,Weapon,1674,9,1,4
+72,Smouldering Spike,Custom,Weapon,1674,8,2,4
+73,Butt Plug Grenade,Custom,Weapon,555,8,0,1
+79,Mr Blue,Custom,Charm,1800,0,3,11
+80,Piranha Strap On,Custom,Weapon,1800,10,2,2
+81,Shoulder Cannon,Custom,Weapon,1800,12,0,2
+82,Bandana,Custom,Charm,1800,0,2,12
+83,Bender,Custom,Charm,1800,4,2,8
+84,Anal Death Beads,Custom,Weapon,1800,10,0,4
+85,Hypno Toad,Custom,Charm,1800,0,0,14
+86,Bitcoin Battle Star,Custom,Weapon,1800,10,0,4
+87,SLR Camera,Custom,Charm,1800,0,0,14
+88,Griffon,Custom,Charm,1800,5,4,5
+89,Lucky Shield,Custom,Armor,1800,0,7,7
+90,Selenes Garbs,Custom,Armor,1800,4,7,3
+91,Battle Drone,Custom,Weapon,1800,10,0,4
+92,Chucky,Custom,Charm,1800,8,2,4
+93,Bracelet of Anubis,Custom,Charm,1800,2,2,10
+94,Maximus Helmet,Custom,Armor,1800,2,10,2
+95,Gladiators Sword,Custom,Weapon,1800,12,2,0
+96,Gladiators Shield,Custom,Armor,1800,0,12,2
+97,The Eight Tails,Custom,Charm,1800,6,2,6
+98,Yoda,Custom,Charm,1800,0,0,14
+99,Raiders Bane,Custom,Charm,1800,7,2,5
+100,Dildozooka,Custom,Weapon,1800,10,0,4
